@@ -32,10 +32,28 @@ Mobile:
 
 # Afbeeldingen
 
+Via DevTools heb ik het laden van afbeeldingen uitgezet. Wat er dan gebeurt op Autowereld.nl is dat er alleen de alt-tags worden getoond. Autowereld heeft dit netjes gedaan:
+
+
+![image](https://github.com/Khdulkadir/break-the-web/assets/144004145/259dbe59-e5b8-44d4-9853-4c654179969a)
+
+
 # Custom fonts/Icon fonts
+
+Via Firefox instellingen heb ik het laden van custom fonts uitgezet. De custom font van Autowereld.nl is Roboto. Na het uitzetten van deze font blijkt dat Autowereld.nl een backup font heeft namelijk Sans Serif, wat standaard aanwezig is op (bijna) alle systemen. Hierdoor behoudt Autowereld.nl de controle over hoe de website tekst eruit ziet zonder een customfont.
 
 # Muis/Trackpad
 
+Zonder Muis of Trackpad is de enige optie om met een toetsenbord te navigeren. In eerste instantie leek dat goed te gaan op Autowereld.nl door te tabben. Alle links werden 1 voor 1 omlijnd tijdens het tabben: 
+
+![image](https://github.com/Khdulkadir/break-the-web/assets/144004145/10ddde08-c677-40a4-8ef5-45b9983e16fc)
+
+Maar het bleek onmogelijk om het filtersysteem te gebruiken met het tabben, omdat de filters geen omlijning hebben wanneer ze gefocust zijn en omdat sommige filters helemaal niet gekozen kunnen worden met tab.
+
 # JavaScript (volledig)
 
+Ik heb Javascript uitgezet met  DevTools. In eerste instantie leek de website goed te werken zonder Javascript. Maar toen bleek dat de filters niet meer functioneerden. Een ander groot probleem is dat de cookie popup niet geaccepteerd kon worden waardoor de website helemaal onbruikbaar was.
+
 # Content/Ad blockers
+
+Tijdens het gebruik van Ad Blockers werkte de site goed. Eventuele ongerelateerde advertenties werden correct geblokkeerd.
