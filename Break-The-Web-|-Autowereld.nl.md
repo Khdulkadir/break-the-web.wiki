@@ -50,9 +50,14 @@ Zonder Muis of Trackpad is de enige optie om met een toetsenbord te navigeren. I
 
 Maar het bleek onmogelijk om het filtersysteem te gebruiken met het tabben, omdat de filters geen omlijning hebben wanneer ze gefocust zijn en omdat sommige filters helemaal niet gekozen kunnen worden met tab.
 
+Dit kan opgelost worden door de filters met css :focused een omlijning te geven en de filters met goede html te bouwen waardoor ze te navigeren zijn met tab.
+
 # JavaScript (volledig)
 
-Ik heb Javascript uitgezet met  DevTools. In eerste instantie leek de website goed te werken zonder Javascript. Maar toen bleek dat de filters niet meer functioneerden. Een ander groot probleem is dat de cookie popup niet geaccepteerd kon worden waardoor de website helemaal onbruikbaar was.
+Ik heb Javascript uitgezet met  DevTools. In eerste instantie leek de website goed te werken zonder Javascript. Maar toen bleek dat de filters niet meer functioneerden. De filter zou alleen moeten kunnen werken met goede HTML, zodat deze niet onbruikbaar zijn zonder javascript.
+
+Een ander groot probleem is dat de cookie popup niet geaccepteerd kon worden waardoor de website helemaal onbruikbaar was. Een oplossing hiervoor is dat als Autowereld een gebruiker zonder javascript de cookiepopup niet toont.
+
 
 # Content/Ad blockers
 
