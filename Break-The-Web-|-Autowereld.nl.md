@@ -3,12 +3,12 @@
 Desktop: 
 
 
-![desktop-ss](https://github.com/Khdulkadir/break-the-web/assets/144004145/74ace0eb-40e7-4e37-b591-b42b35bed3c8)
+![desktop](https://github.com/Khdulkadir/break-the-web/assets/144004145/e90df853-7989-4dbe-8829-c57ee751d690)
 
 Mobile:
 
 
-![mobile-ss](https://github.com/Khdulkadir/break-the-web/assets/144004145/0bea6b87-2680-4d1c-8cd4-dfc8871dc064)
+![mobile](https://github.com/Khdulkadir/break-the-web/assets/144004145/1820abaf-3e6b-4dc2-8247-cabb27b7dd49)
 
 # Afbeeldingen
 
