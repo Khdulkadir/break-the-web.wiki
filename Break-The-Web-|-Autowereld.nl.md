@@ -18,18 +18,24 @@ Op desktop doet Autowereld het goed, op mobiel is de score lager.
 **Largest Contentful Paint:**
 
 -Hoe lang het duurt voordat het grootste element gerenderd is.
+Op desktop doet Autowereld het goed, op mobiel is de score lager.
+
 
 **Total Blocking time:**
 
 -Hoe lang het duurt voordat de gebruiker kan interageren met de pagina.
+Op desktop doet Autowereld het goed, op mobiel is de score lager.
 
 **Speed Index:**
 
 -Hoe lang het duurt voordat de website visueel geladen is.
+Op desktop doet Autowereld het goed, op mobiel is de score lager.
+
 
 **Cumulative Layout Shift:**
 
 -Hoeveel de pagina verschuift tijdens het renderen.
+De pagina verschuift niet en dus is CLS 0.
 
 # Afbeeldingen
 
