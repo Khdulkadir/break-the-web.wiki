@@ -13,6 +13,7 @@ Mobile:
 **First Contentful Paint:**
 
 -Hoe lang het duurt voordat de eerste element van de pagina in de browser gerenderd is.
+Op desktop doet Autowereld het goed, op mobiel is de score lager.
 
 **Largest Contentful Paint:**
 
