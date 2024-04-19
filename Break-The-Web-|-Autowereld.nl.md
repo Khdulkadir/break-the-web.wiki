@@ -41,6 +41,8 @@ Verbeterpunten volgens de pagespeed test:
 
 ![Screenshot_5](https://github.com/Khdulkadir/break-the-web/assets/144004145/bdcecfaf-e67b-4877-8e28-eb58a3e33579)
 
+Er is te veel onnodig javascript gebruikt (waar ook html en css mogelijk was), wat de score verlaagt
+
 
 # Afbeeldingen
 
@@ -62,7 +64,7 @@ Zonder Muis of Trackpad is de enige optie om met een toetsenbord te navigeren. I
 
 Maar het bleek onmogelijk om het filtersysteem te gebruiken met het tabben, omdat de filters geen omlijning hebben wanneer ze gefocust zijn en omdat sommige filters helemaal niet gekozen kunnen worden met tab.
 
-Dit kan opgelost worden door de filters met css :focused een omlijning te geven en de filters met goede html te bouwen waardoor ze te navigeren zijn met tab.
+Dit kan opgelost worden door de filters met css :focused een omlijning te geven en de filters met goede html te bouwen waardoor ze te navigeren zijn met tab. De filters zijn deels met select en deels met javascript gemaakt. De select filters werken wel. Maar de javascript filters konden bijvoorbeeld met modal gebouwd worden ipv met javascript.
 
 # JavaScript (volledig)
 
