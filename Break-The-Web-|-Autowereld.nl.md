@@ -37,6 +37,11 @@ Op desktop doet Autowereld het goed, op mobiel is de score lager.
 -Hoeveel de pagina verschuift tijdens het renderen.
 De pagina verschuift niet en dus is CLS 0.
 
+Verbeterpunten volgens de pagespeed test: 
+
+![Screenshot_5](https://github.com/Khdulkadir/break-the-web/assets/144004145/bdcecfaf-e67b-4877-8e28-eb58a3e33579)
+
+
 # Afbeeldingen
 
 Via DevTools heb ik het laden van afbeeldingen uitgezet. Wat er dan gebeurt op Autowereld.nl is dat er alleen de alt-tags worden getoond. Autowereld heeft dit netjes gedaan:
